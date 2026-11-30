@@ -1,1 +1,1 @@
-{"v":1,"seq":1796060457,"issued":1796060457,"packs":[]}
+{"v":1,"seq":1796060458,"issued":1796060458,"packs":[{"id":"tone_test","type":"audio","version":1,"minApp":4,"file":"tone_test.mp3","sha256":"3f57d33fd367464059d91d4b1803416be356c48402c6c4edf257cd5c98aa0c28","size":32677,"label":"مقطع اختبار","use":"notify"}]}
