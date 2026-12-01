@@ -1,18 +1,1 @@
-{
- "messages": [
-  {
-   "id": "owner-1796087198638",
-   "title": "بسم الله",
-   "body": "تجربه",
-   "link": "https://www.facebook.com/share/1FFxUrBLMo/",
-   "expires": 1796173598
-  },
-  {
-   "id": "2026-12-01-update-soon-3",
-   "title": "بنفكّرك",
-   "body": "انتظرونا بعد قليل تحديث مهم لتطبيق بنفكّرك",
-   "maxVersion": 1,
-   "expires": 1796504576
-  }
- ]
-}
+{"messages": [{"id": "2026-12-01-update-soon-3", "title": "بنفكّرك", "body": "انتظرونا بعد قليل تحديث مهم لتطبيق بنفكّرك", "maxVersion": 1, "expires": 1796504576}]}
