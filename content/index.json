@@ -1,1 +1,1 @@
-{"v":1,"seq":1796236268,"issued":1796236268,"packs":[{"id":"owner_colours","type":"colours","version":1,"minApp":9,"file":"owner_colours_v1.json","sha256":"3c352ffd58925dfa2c4bac55a89cbba13919c50670ee5a926a7bd184984d0550","size":1328,"label":"colours"}]}
+{"v":1,"seq":1796236558,"issued":1796236558,"packs":[{"id":"owner_colours","type":"colours","version":2,"minApp":9,"file":"owner_colours_v2.json","sha256":"908c1e9b0f73e1e8f29d21ba7e7f9f3db792c3fa0372512532f63fd7c2e4cfff","size":1350,"label":"colours"}]}
