@@ -6,6 +6,15 @@
       "body": "نسخة جديدة من بنفكّرك وصلت 🤍 ستوديو بطاقات وعدّاد للصلاة وتنبيهات صوتية جديدة. حمّلها من benfakrak.blogspot.com",
       "maxVersion": 1,
       "expires": 1801440000
+    },
+    {
+      "id": "2026-12-02-strip-1-1-1",
+      "kind": "banner",
+      "title": "تحديث متوفر",
+      "body": "إصدار جديد من بنفكّرك: benfakrak.github.io",
+      "minVersion": 10,
+      "maxVersion": 10,
+      "expires": 1796471372
     }
   ]
 }
