@@ -1,7 +1,7 @@
 {
- "versionCode": 78,
- "versionName": "1.3.60",
- "url": "https://benfakrak.github.io/t/b91e18c030f90eca720b647b39401b55/benfakrak-1.3.60-code78.apk",
- "sha256": "1a803e51f0cf2f77961e1e6176162c07a6bdca8f1395b7d0c77b912b9e6a4c7d",
- "notes": "إصلاح سبب إن التطبيق مش بيفتح: خدمة تنزيل التحديث كانت بتوقف التطبيق عند الفتح. بقت تتقفل بهدوء لو مفيش لينك سليم، ومن غير ما توقف التطبيق."
+ "versionCode": 79,
+ "versionName": "1.3.61",
+ "url": "https://benfakrak.github.io/t/ff2ff167b137c95cfc9ece4fa5f2698b/benfakrak-1.3.61-code79.apk",
+ "sha256": "cd057c9b5b1e3bb33ac049c0d50f65f4c2dea76d97ceca6fd50604aa32fc245f",
+ "notes": "إصلاح كراش فتح الرئيسية (ScrollView كان جواه أكتر من عنصر)، وإصلاح كراش خدمة تنزيل التحديث عند الفتح."
 }
