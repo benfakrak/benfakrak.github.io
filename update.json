@@ -1,7 +1,10 @@
 {
-  "versionCode": 95,
-  "versionName": "1.3.77",
-  "url": "https://benfakrak-users.benfakrak.workers.dev/dl/app-1.3.77-code95.apk",
-  "sha256": "97f00b91d68b144e31e85c4ac4831c890a1d7b92d5da695b2c8478d366f7b697",
-  "notes": "• إصلاح اختفاء الإشعار: قناة الإشعارات بقت ساكتة من أول لحظة والتطبيق مابيلمسهاش تاني.\n• «جرّب إشعار» بقى يقولك بالظبط النظام شايف إيه لو الإشعار ما ظهرش.\n• التذكير الصوتي بيوصل: المنبّه بيتسجّل زي الأذان بالظبط.\n• نصوص الأزرار مابقتش تتقص، والصوت مرة واحدة."
+  "versionCode": 96,
+  "versionName": "1.3.78",
+  "url": "https://benfakrak-users.benfakrak.workers.dev/dl/app-1.3.78-code96.apk",
+  "sha256": "6b06d8ad77e791cbd11a6654106c8022289d0ed6b86e307f9902d88ef6175ca2",
+  "notes": "• تحديث جديد بإصلاحات وتحسينات.",
+  "only": [
+    "9a8c6fe1"
+  ]
 }
