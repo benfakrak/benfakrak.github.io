@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "1.3.71",
-  "url": "https://benfakrak-users.benfakrak.workers.dev/dl/app-1.3.71-code89.apk",
-  "sha256": "3fb6b5e02ed0345eeada5741754b77a0c8620f2db1a5503f861fa3308b257ecb",
-  "notes": "• شاشة التحديث بقت بتوريك نسبة حقيقية، ولما التنزيل يخلص بتفتح على «تثبيت».\n• الأنثى تقدر تختار صوت التذكيرات: أنثى أو رجالي، وترجع في أي وقت. الذكر بيفضل رجالي دايمًا."
+  "versionCode": 90,
+  "versionName": "1.3.72",
+  "url": "https://benfakrak-users.benfakrak.workers.dev/dl/app-1.3.72-code90.apk",
+  "sha256": "86d5b63d2ec421215152d60ac76a6ed951bc71e886f7b72414239d3d18318dcd",
+  "notes": "• التنزيل مايقفش على ٠٪: لو فيه ملف جزئي قديم التطبيق بيمسحه ويبدأ من الأول.\n• التطبيق بيتأكد من بصمة النسخة قبل التثبيت، فمايثبتش ملف ناقص أو غلط."
 }
