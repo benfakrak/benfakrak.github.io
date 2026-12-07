@@ -1,8 +1,8 @@
 {
-  "versionCode": 100,
-  "versionName": "1.3.82",
-  "url": "https://benfakrak-users.benfakrak.workers.dev/dl/app-1.3.82-code100.apk",
-  "sha256": "2caa6789924ab10ecb6a96e4a0ceacbb73dd49e8495a95a26e1b70c246cca982",
+  "versionCode": 101,
+  "versionName": "1.3.83",
+  "url": "https://benfakrak-users.benfakrak.workers.dev/dl/app-1.3.83-code101.apk",
+  "sha256": "f08d6a9d98111a3184c4738581ba29a5c84133edd2c8dac914dc467a93bfa97d",
   "notes": "• تحديث جديد بإصلاحات وتحسينات.",
   "only": [
     "9a8c6fe1"
