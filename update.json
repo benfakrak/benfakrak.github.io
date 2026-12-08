@@ -1,8 +1,8 @@
 {
-  "versionCode": 155,
-  "versionName": "2.0.4",
-  "url": "https://benfakrak-users.benfakrak.workers.dev/dl/app-2.0.4-code155.apk",
-  "sha256": "b3fab54549c17ff5e101e956444acf748de3c5fe4b6718a1d4dca7c9ef3ab74f",
-  "notes": "• صفحة «المجتمع»: اكتب بوستات وشوف بوستات الناس وأصدقائك.\n• زرار «جزاك الله خيرًا +١» على كل بوست.\n• تحسينات وإصلاحات في العرض.",
+  "versionCode": 150,
+  "versionName": "2.0.1",
+  "url": "https://benfakrak-users.benfakrak.workers.dev/dl/app-2.0.1-code150.apk",
+  "sha256": "ed6225ce9b430112b9458d07f6f6b911e758d5aeeec24668a1a6ed05c9c436b4",
+  "notes": "• نقل «النوع» و«صوت التذكيرات» إلى قسم «الأصوات» في الإعدادات.\n• إصلاح عرض النوع عند فتح الإعدادات ومسحه عند تسجيل الخروج.",
   "only": []
 }
