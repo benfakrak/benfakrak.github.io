@@ -1,8 +1,9 @@
 {
-  "versionCode": 157,
-  "versionName": "2.0.6",
-  "url": "https://benfakrak-users.benfakrak.workers.dev/dl/app.apk",
-  "sha256": "aff72dc35c69ab2443b5f80587994417bab06b5a5cc49b5836c8bb7071034c2a",
-  "notes": "• إضافة كارت الطقس في الرئيسية — درجة الحرارة في مكانك ومواقيت اليوم.\n• تحسينات وإصلاحات في العرض والتصميم.\n• الأقسام والخلفيات والمجتمع بقوا أسهل في الاستخدام.\n• التحديث متاح دلوقتي — نزّله وجرّب النسخة الجديدة.",
-  "only": []
+  "versionCode": 158,
+  "versionName": "2.0.7",
+  "url": "https://benfakrak-users.benfakrak.workers.dev/dl/app-k7m2q9f4t8v1b3z6x5w0.apk",
+  "sha256": "6794da5c06fa4c344dbdf637941af9437b155bf42ca59bc951e84882ef8b75af",
+  "only": [
+    "7a4a0267"
+  ]
 }
