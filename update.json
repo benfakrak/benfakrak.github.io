@@ -1,9 +1,6 @@
 {
-  "versionCode": 163,
-  "versionName": "2.1.0",
-  "url": "https://benfakrak-users.benfakrak.workers.dev/dl/app-2.1.0-163.apk?t=1797681242.233f173232f87e1c61d5d0b326dbde5241223f0435fad3699424f4278b8ff41e",
-  "sha256": "79f81f25c245ca927a2b45d7ce8f5f63f894e8719cd71ffa386beb05fb4144bb",
-  "only": [
-    "7a4a0267"
-  ]
+  "versionCode": 157,
+  "versionName": "2.0.6",
+  "url": "https://benfakrak-users.benfakrak.workers.dev/dl/app-2.0.6-code157.apk",
+  "sha256": "aff72dc35c69ab2443b5f80587994417bab06b5a5cc49b5836c8bb7071034c2a"
 }
