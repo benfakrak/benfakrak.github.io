@@ -11,24 +11,6 @@
    "title": "١٠٠٠ نقطة هدية",
    "body": "سجّل في التطبيق، وادخل الكود PUKEGVFB في «إضافة نقاط بالكود» — وهتاخد ١٠٠٠ نقطة. العرض لأول ٢٠ واحد يدخلوا الكود.",
    "minVersion": 8
-  },
-  {
-   "id": "owner-1797166186904",
-   "title": "حدّث بنفكّرك",
-   "body": "فيه نسخة أحدث من بنفكّرك فيها إصلاحات وتحسينات كتير. حدّث التطبيق عشان تاخد أحسن تجربة.",
-   "kind": "update",
-   "minVersion": 8,
-   "maxVersion": 156,
-   "link": "https://benfakrak-users.benfakrak.workers.dev/dl/app.apk"
-  },
-  {
-   "id": "owner-1796728706449",
-   "title": "تحديث بنفكّرك",
-   "body": "بنفكّرك بقى شبكة تواصل اجتماعي إسلامي: صفحة «المجتمع» تكتب فيها بوستات وتشوف بوستات الناس وأصدقائك، وزرار «جزاك الله خيرًا +١». حدّث التطبيق من هنا.",
-   "kind": "update",
-   "minVersion": 8,
-   "maxVersion": 154,
-   "link": "https://benfakrak-users.benfakrak.workers.dev/dl/app.apk"
   }
  ]
 }
