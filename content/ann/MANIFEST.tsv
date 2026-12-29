@@ -1,0 +1,661 @@
+clip	voice	time
+ayah_from_a_a	Sadaltager	مِنَ الآيَة
+ayah_from_a_b	Orus	مِنَ الآيَة
+ayah_from_b_a	Sadaltager	مِنَ الآيَة
+ayah_from_b_b	Orus	مِنَ الآيَة
+ayah_to_a_a	Sadaltager	إِلَى الآيَة
+ayah_to_a_b	Orus	إِلَى الآيَة
+ayah_to_b_a	Sadaltager	إِلَى الآيَة
+ayah_to_b_b	Orus	إِلَى الآيَة
+ibtihal_title_naqshabandy_a_a	Sadaltager	خِتامُ الصَّوْمِ وَإِخْراجِ الزَّكاة
+ibtihal_title_naqshabandy_a_b	Orus	خِتامُ الصَّوْمِ وَإِخْراجِ الزَّكاة
+ibtihal_title_naqshabandy_b_a	Sadaltager	خِتامُ الصَّوْمِ وَإِخْراجِ الزَّكاة
+ibtihal_title_naqshabandy_b_b	Orus	خِتامُ الصَّوْمِ وَإِخْراجِ الزَّكاة
+ibtihal_title_tobar_a_a	Sadaltager	سُبْحانَ رَبِّي عُدَّتي وَنَجاحي
+ibtihal_title_tobar_a_b	Orus	سُبْحانَ رَبِّي عُدَّتي وَنَجاحي
+ibtihal_title_tobar_b_a	Sadaltager	سُبْحانَ رَبِّي عُدَّتي وَنَجاحي
+ibtihal_title_tobar_b_b	Orus	سُبْحانَ رَبِّي عُدَّتي وَنَجاحي
+ibtihal_title_toukhy_a_a	Sadaltager	اللَّهُمَّ يا واسِعَ الفَضْلِ وَالعَطاء
+ibtihal_title_toukhy_a_b	Orus	اللَّهُمَّ يا واسِعَ الفَضْلِ وَالعَطاء
+ibtihal_title_toukhy_b_a	Sadaltager	اللَّهُمَّ يا واسِعَ الفَضْلِ وَالعَطاء
+ibtihal_title_toukhy_b_b	Orus	اللَّهُمَّ يا واسِعَ الفَضْلِ وَالعَطاء
+ident_a_a	Sadaltager	إِذاعَةُ بِنْفَكِّرَك لِلْقُرْآنِ الكَريم، أَهْلًا بِكُم
+ident_a_b	Orus	إِذاعَةُ بِنْفَكِّرَك لِلْقُرْآنِ الكَريم، أَهْلًا بِكُم
+ident_b_a	Sadaltager	إِذاعَةُ بِنْفَكِّرَك لِلْقُرْآنِ الكَريم، أَهْلًا بِكُم
+ident_b_b	Orus	إِذاعَةُ بِنْفَكِّرَك لِلْقُرْآنِ الكَريم، أَهْلًا بِكُم
+join_and_a_a	Sadaltager	وَ
+join_and_a_b	Orus	وَ
+join_and_b_a	Sadaltager	وَ
+join_and_b_b	Orus	وَ
+link_concert_a_a	Sadaltager	وَنَسْتَمِعُ الآنَ إِلى تَسْجيلِ حَفْلَةٍ لِلشَّيْخ
+link_concert_a_b	Orus	وَنَسْتَمِعُ الآنَ إِلى تَسْجيلِ حَفْلَةٍ لِلشَّيْخ
+link_concert_b_a	Sadaltager	وَنَسْتَمِعُ الآنَ إِلى تَسْجيلِ حَفْلَةٍ لِلشَّيْخ
+link_concert_b_b	Orus	وَنَسْتَمِعُ الآنَ إِلى تَسْجيلِ حَفْلَةٍ لِلشَّيْخ
+link_ibtihal_a_a	Sadaltager	وابْتِهالٌ لِلشَّيْخ
+link_ibtihal_a_b	Orus	وابْتِهالٌ لِلشَّيْخ
+link_ibtihal_b_a	Sadaltager	وابْتِهالٌ لِلشَّيْخ
+link_ibtihal_b_b	Orus	وابْتِهالٌ لِلشَّيْخ
+link_reciter_a_a	Sadaltager	وَيَتْلُو عَلَيْنا الآنَ الشَّيْخ
+link_reciter_a_b	Orus	وَيَتْلُو عَلَيْنا الآنَ الشَّيْخ
+link_reciter_b_a	Sadaltager	وَيَتْلُو عَلَيْنا الآنَ الشَّيْخ
+link_reciter_b_b	Orus	وَيَتْلُو عَلَيْنا الآنَ الشَّيْخ
+link_surah_a_a	Sadaltager	مِنْ سُورَة
+link_surah_a_b	Orus	مِنْ سُورَة
+link_surah_b_a	Sadaltager	مِنْ سُورَة
+link_surah_b_b	Orus	مِنْ سُورَة
+place_alexandria_a_a	Sadaltager	الإِسْكَنْدَرِيَّة
+place_alexandria_a_b	Orus	الإِسْكَنْدَرِيَّة
+place_alexandria_b_a	Sadaltager	الإِسْكَنْدَرِيَّة
+place_alexandria_b_b	Orus	الإِسْكَنْدَرِيَّة
+place_asyut_a_a	Sadaltager	أَسْيُوط
+place_asyut_a_b	Orus	أَسْيُوط
+place_asyut_b_a	Sadaltager	أَسْيُوط
+place_asyut_b_b	Orus	أَسْيُوط
+place_fahd_a_a	Sadaltager	مَسْجِد فَهْد السالِم بِالكُوَيْت
+place_fahd_a_b	Orus	مَسْجِد فَهْد السالِم بِالكُوَيْت
+place_fahd_b_a	Sadaltager	مَسْجِد فَهْد السالِم بِالكُوَيْت
+place_fahd_b_b	Orus	مَسْجِد فَهْد السالِم بِالكُوَيْت
+place_girga_a_a	Sadaltager	جِرْجا
+place_girga_a_b	Orus	جِرْجا
+place_girga_b_a	Sadaltager	جِرْجا
+place_girga_b_b	Orus	جِرْجا
+place_kuwait_a_a	Sadaltager	الكُوَيْت
+place_kuwait_a_b	Orus	الكُوَيْت
+place_kuwait_b_a	Sadaltager	الكُوَيْت
+place_kuwait_b_b	Orus	الكُوَيْت
+place_libya_a_a	Sadaltager	لِيبِيا
+place_libya_a_b	Orus	لِيبِيا
+place_libya_b_a	Sadaltager	لِيبِيا
+place_libya_b_b	Orus	لِيبِيا
+place_open_air_a_a	Sadaltager	حَفْلَة خارِجِيَّة
+place_open_air_a_b	Orus	حَفْلَة خارِجِيَّة
+place_open_air_b_a	Sadaltager	حَفْلَة خارِجِيَّة
+place_open_air_b_b	Orus	حَفْلَة خارِجِيَّة
+place_syria_a_a	Sadaltager	سُورِيا
+place_syria_a_b	Orus	سُورِيا
+place_syria_b_a	Sadaltager	سُورِيا
+place_syria_b_b	Orus	سُورِيا
+place_umawi_a_a	Sadaltager	الجامِع الأُمَوي بِدِمَشْق
+place_umawi_a_b	Orus	الجامِع الأُمَوي بِدِمَشْق
+place_umawi_b_a	Sadaltager	الجامِع الأُمَوي بِدِمَشْق
+place_umawi_b_b	Orus	الجامِع الأُمَوي بِدِمَشْق
+place_zaynab_a_a	Sadaltager	مَسْجِد السَّيِّدَة زَيْنَب
+place_zaynab_a_b	Orus	مَسْجِد السَّيِّدَة زَيْنَب
+place_zaynab_b_a	Sadaltager	مَسْجِد السَّيِّدَة زَيْنَب
+place_zaynab_b_b	Orus	مَسْجِد السَّيِّدَة زَيْنَب
+reciter_abdulbasit_abdulsamad_a_a	Sadaltager	عَبْد الباسِط عَبْد الصَّمَد
+reciter_abdulbasit_abdulsamad_a_b	Orus	عَبْد الباسِط عَبْد الصَّمَد
+reciter_abdulbasit_abdulsamad_b_a	Sadaltager	عَبْد الباسِط عَبْد الصَّمَد
+reciter_abdulbasit_abdulsamad_b_b	Orus	عَبْد الباسِط عَبْد الصَّمَد
+reciter_ahmed_amer_a_a	Sadaltager	أَحْمَد عامِر
+reciter_ahmed_amer_a_b	Orus	أَحْمَد عامِر
+reciter_ahmed_amer_b_a	Sadaltager	أَحْمَد عامِر
+reciter_ahmed_amer_b_b	Orus	أَحْمَد عامِر
+reciter_ahmed_maasarawi_a_a	Sadaltager	أَحْمَد عيسى المَعْصَراوي
+reciter_ahmed_maasarawi_a_b	Orus	أَحْمَد عيسى المَعْصَراوي
+reciter_ahmed_maasarawi_b_a	Sadaltager	أَحْمَد عيسى المَعْصَراوي
+reciter_ahmed_maasarawi_b_b	Orus	أَحْمَد عيسى المَعْصَراوي
+reciter_ahmed_naeinaa_a_a	Sadaltager	أَحْمَد نُعَيْنِع
+reciter_ahmed_naeinaa_a_b	Orus	أَحْمَد نُعَيْنِع
+reciter_ahmed_naeinaa_b_a	Sadaltager	أَحْمَد نُعَيْنِع
+reciter_ahmed_naeinaa_b_b	Orus	أَحْمَد نُعَيْنِع
+reciter_ali_haggag_elsuesy_a_a	Sadaltager	عَلي حَجّاج السُّوَيْسي
+reciter_ali_haggag_elsuesy_a_b	Orus	عَلي حَجّاج السُّوَيْسي
+reciter_ali_haggag_elsuesy_b_a	Sadaltager	عَلي حَجّاج السُّوَيْسي
+reciter_ali_haggag_elsuesy_b_b	Orus	عَلي حَجّاج السُّوَيْسي
+reciter_mahmoud_abdelhakam_a_a	Sadaltager	مَحْمود عَبْد الحَكَم
+reciter_mahmoud_abdelhakam_a_b	Orus	مَحْمود عَبْد الحَكَم
+reciter_mahmoud_abdelhakam_b_a	Sadaltager	مَحْمود عَبْد الحَكَم
+reciter_mahmoud_abdelhakam_b_b	Orus	مَحْمود عَبْد الحَكَم
+reciter_mahmoud_ali_elbanna_a_a	Sadaltager	مَحْمود عَلي البَنّا
+reciter_mahmoud_ali_elbanna_a_b	Orus	مَحْمود عَلي البَنّا
+reciter_mahmoud_ali_elbanna_b_a	Sadaltager	مَحْمود عَلي البَنّا
+reciter_mahmoud_ali_elbanna_b_b	Orus	مَحْمود عَلي البَنّا
+reciter_mahmoud_khalil_alhusary_a_a	Sadaltager	مَحْمود خَليل الحُصَري
+reciter_mahmoud_khalil_alhusary_a_b	Orus	مَحْمود خَليل الحُصَري
+reciter_mahmoud_khalil_alhusary_b_a	Sadaltager	مَحْمود خَليل الحُصَري
+reciter_mahmoud_khalil_alhusary_b_b	Orus	مَحْمود خَليل الحُصَري
+reciter_mohamed_eltablawy_a_a	Sadaltager	مُحَمَّد الطَّبْلاوي
+reciter_mohamed_eltablawy_a_b	Orus	مُحَمَّد الطَّبْلاوي
+reciter_mohamed_eltablawy_b_a	Sadaltager	مُحَمَّد الطَّبْلاوي
+reciter_mohamed_eltablawy_b_b	Orus	مُحَمَّد الطَّبْلاوي
+reciter_mohamed_minshawi_a_a	Sadaltager	مُحَمَّد صِدِّيق المِنْشاوي
+reciter_mohamed_minshawi_a_b	Orus	مُحَمَّد صِدِّيق المِنْشاوي
+reciter_mohamed_minshawi_b_a	Sadaltager	مُحَمَّد صِدِّيق المِنْشاوي
+reciter_mohamed_minshawi_b_b	Orus	مُحَمَّد صِدِّيق المِنْشاوي
+reciter_mohamed_refaat_a_a	Sadaltager	مُحَمَّد رِفْعَت
+reciter_mohamed_refaat_a_b	Orus	مُحَمَّد رِفْعَت
+reciter_mohamed_refaat_b_a	Sadaltager	مُحَمَّد رِفْعَت
+reciter_mohamed_refaat_b_b	Orus	مُحَمَّد رِفْعَت
+reciter_mostafa_ismail_a_a	Sadaltager	مُصْطَفى إِسْماعيل
+reciter_mostafa_ismail_a_b	Orus	مُصْطَفى إِسْماعيل
+reciter_mostafa_ismail_b_a	Sadaltager	مُصْطَفى إِسْماعيل
+reciter_mostafa_ismail_b_b	Orus	مُصْطَفى إِسْماعيل
+reciter_nasr_eldin_tobar_a_a	Sadaltager	نَصْر الدِّين طُوبار
+reciter_nasr_eldin_tobar_a_b	Orus	نَصْر الدِّين طُوبار
+reciter_nasr_eldin_tobar_b_a	Sadaltager	نَصْر الدِّين طُوبار
+reciter_nasr_eldin_tobar_b_b	Orus	نَصْر الدِّين طُوبار
+reciter_shaaban_elsayad_a_a	Sadaltager	شَعْبان الصَّيّاد
+reciter_shaaban_elsayad_a_b	Orus	شَعْبان الصَّيّاد
+reciter_shaaban_elsayad_b_a	Sadaltager	شَعْبان الصَّيّاد
+reciter_shaaban_elsayad_b_b	Orus	شَعْبان الصَّيّاد
+surah_001_a_a	Sadaltager	الفاتحة
+surah_001_a_b	Orus	الفاتحة
+surah_001_b_a	Sadaltager	الفاتحة
+surah_001_b_b	Orus	الفاتحة
+surah_002_a_a	Sadaltager	البقرة
+surah_002_a_b	Orus	البقرة
+surah_002_b_a	Sadaltager	البقرة
+surah_002_b_b	Orus	البقرة
+surah_003_a_a	Sadaltager	آل عِمْران
+surah_003_a_b	Orus	آل عِمْران
+surah_003_b_a	Sadaltager	آل عِمْران
+surah_003_b_b	Orus	آل عِمْران
+surah_004_a_a	Sadaltager	النساء
+surah_004_a_b	Orus	النساء
+surah_004_b_a	Sadaltager	النساء
+surah_004_b_b	Orus	النساء
+surah_005_a_a	Sadaltager	المائدة
+surah_005_a_b	Orus	المائدة
+surah_005_b_a	Sadaltager	المائدة
+surah_005_b_b	Orus	المائدة
+surah_006_a_a	Sadaltager	الأنعام
+surah_006_a_b	Orus	الأنعام
+surah_006_b_a	Sadaltager	الأنعام
+surah_006_b_b	Orus	الأنعام
+surah_007_a_a	Sadaltager	الأعراف
+surah_007_a_b	Orus	الأعراف
+surah_007_b_a	Sadaltager	الأعراف
+surah_007_b_b	Orus	الأعراف
+surah_008_a_a	Sadaltager	الأنفال
+surah_008_a_b	Orus	الأنفال
+surah_008_b_a	Sadaltager	الأنفال
+surah_008_b_b	Orus	الأنفال
+surah_009_a_a	Sadaltager	التوبة
+surah_009_a_b	Orus	التوبة
+surah_009_b_a	Sadaltager	التوبة
+surah_009_b_b	Orus	التوبة
+surah_010_a_a	Sadaltager	يونس
+surah_010_a_b	Orus	يونس
+surah_010_b_a	Sadaltager	يونس
+surah_010_b_b	Orus	يونس
+surah_011_a_a	Sadaltager	هود
+surah_011_a_b	Orus	هود
+surah_011_b_a	Sadaltager	هود
+surah_011_b_b	Orus	هود
+surah_012_a_a	Sadaltager	يوسف
+surah_012_a_b	Orus	يوسف
+surah_012_b_a	Sadaltager	يوسف
+surah_012_b_b	Orus	يوسف
+surah_013_a_a	Sadaltager	الرعد
+surah_013_a_b	Orus	الرعد
+surah_013_b_a	Sadaltager	الرعد
+surah_013_b_b	Orus	الرعد
+surah_014_a_a	Sadaltager	ابراهيم
+surah_014_a_b	Orus	ابراهيم
+surah_014_b_a	Sadaltager	ابراهيم
+surah_014_b_b	Orus	ابراهيم
+surah_015_a_a	Sadaltager	الحجر
+surah_015_a_b	Orus	الحجر
+surah_015_b_a	Sadaltager	الحجر
+surah_015_b_b	Orus	الحجر
+surah_016_a_a	Sadaltager	النحل
+surah_016_a_b	Orus	النحل
+surah_016_b_a	Sadaltager	النحل
+surah_016_b_b	Orus	النحل
+surah_017_a_a	Sadaltager	الإسراء
+surah_017_a_b	Orus	الإسراء
+surah_017_b_a	Sadaltager	الإسراء
+surah_017_b_b	Orus	الإسراء
+surah_018_a_a	Sadaltager	الكهف
+surah_018_a_b	Orus	الكهف
+surah_018_b_a	Sadaltager	الكهف
+surah_018_b_b	Orus	الكهف
+surah_019_a_a	Sadaltager	مريم
+surah_019_a_b	Orus	مريم
+surah_019_b_a	Sadaltager	مريم
+surah_019_b_b	Orus	مريم
+surah_020_a_a	Sadaltager	طاها
+surah_020_a_b	Orus	طاها
+surah_020_b_a	Sadaltager	طاها
+surah_020_b_b	Orus	طاها
+surah_021_a_a	Sadaltager	الأنبياء
+surah_021_a_b	Orus	الأنبياء
+surah_021_b_a	Sadaltager	الأنبياء
+surah_021_b_b	Orus	الأنبياء
+surah_022_a_a	Sadaltager	الحج
+surah_022_a_b	Orus	الحج
+surah_022_b_a	Sadaltager	الحج
+surah_022_b_b	Orus	الحج
+surah_023_a_a	Sadaltager	المؤمنون
+surah_023_a_b	Orus	المؤمنون
+surah_023_b_a	Sadaltager	المؤمنون
+surah_023_b_b	Orus	المؤمنون
+surah_024_a_a	Sadaltager	النور
+surah_024_a_b	Orus	النور
+surah_024_b_a	Sadaltager	النور
+surah_024_b_b	Orus	النور
+surah_025_a_a	Sadaltager	الفرقان
+surah_025_a_b	Orus	الفرقان
+surah_025_b_a	Sadaltager	الفرقان
+surah_025_b_b	Orus	الفرقان
+surah_026_a_a	Sadaltager	الشعراء
+surah_026_a_b	Orus	الشعراء
+surah_026_b_a	Sadaltager	الشعراء
+surah_026_b_b	Orus	الشعراء
+surah_027_a_a	Sadaltager	النمل
+surah_027_a_b	Orus	النمل
+surah_027_b_a	Sadaltager	النمل
+surah_027_b_b	Orus	النمل
+surah_028_a_a	Sadaltager	القصص
+surah_028_a_b	Orus	القصص
+surah_028_b_a	Sadaltager	القصص
+surah_028_b_b	Orus	القصص
+surah_029_a_a	Sadaltager	العنكبوت
+surah_029_a_b	Orus	العنكبوت
+surah_029_b_a	Sadaltager	العنكبوت
+surah_029_b_b	Orus	العنكبوت
+surah_030_a_a	Sadaltager	الروم
+surah_030_a_b	Orus	الروم
+surah_030_b_a	Sadaltager	الروم
+surah_030_b_b	Orus	الروم
+surah_031_a_a	Sadaltager	لقمان
+surah_031_a_b	Orus	لقمان
+surah_031_b_a	Sadaltager	لقمان
+surah_031_b_b	Orus	لقمان
+surah_032_a_a	Sadaltager	السجدة
+surah_032_a_b	Orus	السجدة
+surah_032_b_a	Sadaltager	السجدة
+surah_032_b_b	Orus	السجدة
+surah_033_a_a	Sadaltager	الأحزاب
+surah_033_a_b	Orus	الأحزاب
+surah_033_b_a	Sadaltager	الأحزاب
+surah_033_b_b	Orus	الأحزاب
+surah_034_a_a	Sadaltager	سَبَأ
+surah_034_a_b	Orus	سَبَأ
+surah_034_b_a	Sadaltager	سَبَأ
+surah_034_b_b	Orus	سَبَأ
+surah_035_a_a	Sadaltager	فاطر
+surah_035_a_b	Orus	فاطر
+surah_035_b_a	Sadaltager	فاطر
+surah_035_b_b	Orus	فاطر
+surah_036_a_a	Sadaltager	ياسين
+surah_036_a_b	Orus	ياسين
+surah_036_b_a	Sadaltager	ياسين
+surah_036_b_b	Orus	ياسين
+surah_037_a_a	Sadaltager	الصافات
+surah_037_a_b	Orus	الصافات
+surah_037_b_a	Sadaltager	الصافات
+surah_037_b_b	Orus	الصافات
+surah_038_a_a	Sadaltager	صاد
+surah_038_a_b	Orus	صاد
+surah_038_b_a	Sadaltager	صاد
+surah_038_b_b	Orus	صاد
+surah_039_a_a	Sadaltager	الزمر
+surah_039_a_b	Orus	الزمر
+surah_039_b_a	Sadaltager	الزمر
+surah_039_b_b	Orus	الزمر
+surah_040_a_a	Sadaltager	غافر
+surah_040_a_b	Orus	غافر
+surah_040_b_a	Sadaltager	غافر
+surah_040_b_b	Orus	غافر
+surah_041_a_a	Sadaltager	فصلت
+surah_041_a_b	Orus	فصلت
+surah_041_b_a	Sadaltager	فصلت
+surah_041_b_b	Orus	فصلت
+surah_042_a_a	Sadaltager	الشورى
+surah_042_a_b	Orus	الشورى
+surah_042_b_a	Sadaltager	الشورى
+surah_042_b_b	Orus	الشورى
+surah_043_a_a	Sadaltager	الزخرف
+surah_043_a_b	Orus	الزخرف
+surah_043_b_a	Sadaltager	الزخرف
+surah_043_b_b	Orus	الزخرف
+surah_044_a_a	Sadaltager	الدخان
+surah_044_a_b	Orus	الدخان
+surah_044_b_a	Sadaltager	الدخان
+surah_044_b_b	Orus	الدخان
+surah_045_a_a	Sadaltager	الجاثية
+surah_045_a_b	Orus	الجاثية
+surah_045_b_a	Sadaltager	الجاثية
+surah_045_b_b	Orus	الجاثية
+surah_046_a_a	Sadaltager	الأحقاف
+surah_046_a_b	Orus	الأحقاف
+surah_046_b_a	Sadaltager	الأحقاف
+surah_046_b_b	Orus	الأحقاف
+surah_047_a_a	Sadaltager	محمد
+surah_047_a_b	Orus	محمد
+surah_047_b_a	Sadaltager	محمد
+surah_047_b_b	Orus	محمد
+surah_048_a_a	Sadaltager	الفتح
+surah_048_a_b	Orus	الفتح
+surah_048_b_a	Sadaltager	الفتح
+surah_048_b_b	Orus	الفتح
+surah_049_a_a	Sadaltager	الحجرات
+surah_049_a_b	Orus	الحجرات
+surah_049_b_a	Sadaltager	الحجرات
+surah_049_b_b	Orus	الحجرات
+surah_050_a_a	Sadaltager	قاف
+surah_050_a_b	Orus	قاف
+surah_050_b_a	Sadaltager	قاف
+surah_050_b_b	Orus	قاف
+surah_051_a_a	Sadaltager	الذاريات
+surah_051_a_b	Orus	الذاريات
+surah_051_b_a	Sadaltager	الذاريات
+surah_051_b_b	Orus	الذاريات
+surah_052_a_a	Sadaltager	الطور
+surah_052_a_b	Orus	الطور
+surah_052_b_a	Sadaltager	الطور
+surah_052_b_b	Orus	الطور
+surah_053_a_a	Sadaltager	النجم
+surah_053_a_b	Orus	النجم
+surah_053_b_a	Sadaltager	النجم
+surah_053_b_b	Orus	النجم
+surah_054_a_a	Sadaltager	القمر
+surah_054_a_b	Orus	القمر
+surah_054_b_a	Sadaltager	القمر
+surah_054_b_b	Orus	القمر
+surah_055_a_a	Sadaltager	الرَّحْمن
+surah_055_a_b	Orus	الرَّحْمن
+surah_055_b_a	Sadaltager	الرَّحْمن
+surah_055_b_b	Orus	الرَّحْمن
+surah_056_a_a	Sadaltager	الواقعة
+surah_056_a_b	Orus	الواقعة
+surah_056_b_a	Sadaltager	الواقعة
+surah_056_b_b	Orus	الواقعة
+surah_057_a_a	Sadaltager	الحديد
+surah_057_a_b	Orus	الحديد
+surah_057_b_a	Sadaltager	الحديد
+surah_057_b_b	Orus	الحديد
+surah_058_a_a	Sadaltager	المجادلة
+surah_058_a_b	Orus	المجادلة
+surah_058_b_a	Sadaltager	المجادلة
+surah_058_b_b	Orus	المجادلة
+surah_059_a_a	Sadaltager	الحشر
+surah_059_a_b	Orus	الحشر
+surah_059_b_a	Sadaltager	الحشر
+surah_059_b_b	Orus	الحشر
+surah_060_a_a	Sadaltager	الممتحنة
+surah_060_a_b	Orus	الممتحنة
+surah_060_b_a	Sadaltager	الممتحنة
+surah_060_b_b	Orus	الممتحنة
+surah_061_a_a	Sadaltager	الصف
+surah_061_a_b	Orus	الصف
+surah_061_b_a	Sadaltager	الصف
+surah_061_b_b	Orus	الصف
+surah_062_a_a	Sadaltager	الجمعة
+surah_062_a_b	Orus	الجمعة
+surah_062_b_a	Sadaltager	الجمعة
+surah_062_b_b	Orus	الجمعة
+surah_063_a_a	Sadaltager	المنافقون
+surah_063_a_b	Orus	المنافقون
+surah_063_b_a	Sadaltager	المنافقون
+surah_063_b_b	Orus	المنافقون
+surah_064_a_a	Sadaltager	التغابن
+surah_064_a_b	Orus	التغابن
+surah_064_b_a	Sadaltager	التغابن
+surah_064_b_b	Orus	التغابن
+surah_065_a_a	Sadaltager	الطلاق
+surah_065_a_b	Orus	الطلاق
+surah_065_b_a	Sadaltager	الطلاق
+surah_065_b_b	Orus	الطلاق
+surah_066_a_a	Sadaltager	التحريم
+surah_066_a_b	Orus	التحريم
+surah_066_b_a	Sadaltager	التحريم
+surah_066_b_b	Orus	التحريم
+surah_067_a_a	Sadaltager	الملك
+surah_067_a_b	Orus	الملك
+surah_067_b_a	Sadaltager	الملك
+surah_067_b_b	Orus	الملك
+surah_068_a_a	Sadaltager	القلم
+surah_068_a_b	Orus	القلم
+surah_068_b_a	Sadaltager	القلم
+surah_068_b_b	Orus	القلم
+surah_069_a_a	Sadaltager	الحاقة
+surah_069_a_b	Orus	الحاقة
+surah_069_b_a	Sadaltager	الحاقة
+surah_069_b_b	Orus	الحاقة
+surah_070_a_a	Sadaltager	المعارج
+surah_070_a_b	Orus	المعارج
+surah_070_b_a	Sadaltager	المعارج
+surah_070_b_b	Orus	المعارج
+surah_071_a_a	Sadaltager	نوح
+surah_071_a_b	Orus	نوح
+surah_071_b_a	Sadaltager	نوح
+surah_071_b_b	Orus	نوح
+surah_072_a_a	Sadaltager	الجن
+surah_072_a_b	Orus	الجن
+surah_072_b_a	Sadaltager	الجن
+surah_072_b_b	Orus	الجن
+surah_073_a_a	Sadaltager	المزمل
+surah_073_a_b	Orus	المزمل
+surah_073_b_a	Sadaltager	المزمل
+surah_073_b_b	Orus	المزمل
+surah_074_a_a	Sadaltager	المدثر
+surah_074_a_b	Orus	المدثر
+surah_074_b_a	Sadaltager	المدثر
+surah_074_b_b	Orus	المدثر
+surah_075_a_a	Sadaltager	القيامة
+surah_075_a_b	Orus	القيامة
+surah_075_b_a	Sadaltager	القيامة
+surah_075_b_b	Orus	القيامة
+surah_076_a_a	Sadaltager	الانسان
+surah_076_a_b	Orus	الانسان
+surah_076_b_a	Sadaltager	الانسان
+surah_076_b_b	Orus	الانسان
+surah_077_a_a	Sadaltager	المرسلات
+surah_077_a_b	Orus	المرسلات
+surah_077_b_a	Sadaltager	المرسلات
+surah_077_b_b	Orus	المرسلات
+surah_078_a_a	Sadaltager	النَّبَأ
+surah_078_a_b	Orus	النَّبَأ
+surah_078_b_a	Sadaltager	النَّبَأ
+surah_078_b_b	Orus	النَّبَأ
+surah_079_a_a	Sadaltager	النازعات
+surah_079_a_b	Orus	النازعات
+surah_079_b_a	Sadaltager	النازعات
+surah_079_b_b	Orus	النازعات
+surah_080_a_a	Sadaltager	عبس
+surah_080_a_b	Orus	عبس
+surah_080_b_a	Sadaltager	عبس
+surah_080_b_b	Orus	عبس
+surah_081_a_a	Sadaltager	التكوير
+surah_081_a_b	Orus	التكوير
+surah_081_b_a	Sadaltager	التكوير
+surah_081_b_b	Orus	التكوير
+surah_082_a_a	Sadaltager	الاِنْفِطار
+surah_082_a_b	Orus	الاِنْفِطار
+surah_082_b_a	Sadaltager	الاِنْفِطار
+surah_082_b_b	Orus	الاِنْفِطار
+surah_083_a_a	Sadaltager	المطففين
+surah_083_a_b	Orus	المطففين
+surah_083_b_a	Sadaltager	المطففين
+surah_083_b_b	Orus	المطففين
+surah_084_a_a	Sadaltager	الاِنْشِقاق
+surah_084_a_b	Orus	الاِنْشِقاق
+surah_084_b_a	Sadaltager	الاِنْشِقاق
+surah_084_b_b	Orus	الاِنْشِقاق
+surah_085_a_a	Sadaltager	البروج
+surah_085_a_b	Orus	البروج
+surah_085_b_a	Sadaltager	البروج
+surah_085_b_b	Orus	البروج
+surah_086_a_a	Sadaltager	الطارق
+surah_086_a_b	Orus	الطارق
+surah_086_b_a	Sadaltager	الطارق
+surah_086_b_b	Orus	الطارق
+surah_087_a_a	Sadaltager	الأعلى
+surah_087_a_b	Orus	الأعلى
+surah_087_b_a	Sadaltager	الأعلى
+surah_087_b_b	Orus	الأعلى
+surah_088_a_a	Sadaltager	الغاشية
+surah_088_a_b	Orus	الغاشية
+surah_088_b_a	Sadaltager	الغاشية
+surah_088_b_b	Orus	الغاشية
+surah_089_a_a	Sadaltager	الفجر
+surah_089_a_b	Orus	الفجر
+surah_089_b_a	Sadaltager	الفجر
+surah_089_b_b	Orus	الفجر
+surah_090_a_a	Sadaltager	البلد
+surah_090_a_b	Orus	البلد
+surah_090_b_a	Sadaltager	البلد
+surah_090_b_b	Orus	البلد
+surah_091_a_a	Sadaltager	الشَّمْس
+surah_091_a_b	Orus	الشَّمْس
+surah_091_b_a	Sadaltager	الشَّمْس
+surah_091_b_b	Orus	الشَّمْس
+surah_092_a_a	Sadaltager	الليل
+surah_092_a_b	Orus	الليل
+surah_092_b_a	Sadaltager	الليل
+surah_092_b_b	Orus	الليل
+surah_093_a_a	Sadaltager	الضحى
+surah_093_a_b	Orus	الضحى
+surah_093_b_a	Sadaltager	الضحى
+surah_093_b_b	Orus	الضحى
+surah_094_a_a	Sadaltager	الشرح
+surah_094_a_b	Orus	الشرح
+surah_094_b_a	Sadaltager	الشرح
+surah_094_b_b	Orus	الشرح
+surah_095_a_a	Sadaltager	التين
+surah_095_a_b	Orus	التين
+surah_095_b_a	Sadaltager	التين
+surah_095_b_b	Orus	التين
+surah_096_a_a	Sadaltager	العلق
+surah_096_a_b	Orus	العلق
+surah_096_b_a	Sadaltager	العلق
+surah_096_b_b	Orus	العلق
+surah_097_a_a	Sadaltager	القدر
+surah_097_a_b	Orus	القدر
+surah_097_b_a	Sadaltager	القدر
+surah_097_b_b	Orus	القدر
+surah_098_a_a	Sadaltager	البينة
+surah_098_a_b	Orus	البينة
+surah_098_b_a	Sadaltager	البينة
+surah_098_b_b	Orus	البينة
+surah_099_a_a	Sadaltager	الزَّلْزَلَة
+surah_099_a_b	Orus	الزَّلْزَلَة
+surah_099_b_a	Sadaltager	الزَّلْزَلَة
+surah_099_b_b	Orus	الزَّلْزَلَة
+surah_100_a_a	Sadaltager	العاديات
+surah_100_a_b	Orus	العاديات
+surah_100_b_a	Sadaltager	العاديات
+surah_100_b_b	Orus	العاديات
+surah_101_a_a	Sadaltager	القارِعَة
+surah_101_a_b	Orus	القارِعَة
+surah_101_b_a	Sadaltager	القارِعَة
+surah_101_b_b	Orus	القارِعَة
+surah_102_a_a	Sadaltager	التكاثر
+surah_102_a_b	Orus	التكاثر
+surah_102_b_a	Sadaltager	التكاثر
+surah_102_b_b	Orus	التكاثر
+surah_103_a_a	Sadaltager	العصر
+surah_103_a_b	Orus	العصر
+surah_103_b_a	Sadaltager	العصر
+surah_103_b_b	Orus	العصر
+surah_104_a_a	Sadaltager	الهُمَزَة
+surah_104_a_b	Orus	الهُمَزَة
+surah_104_b_a	Sadaltager	الهُمَزَة
+surah_104_b_b	Orus	الهُمَزَة
+surah_105_a_a	Sadaltager	الفيل
+surah_105_a_b	Orus	الفيل
+surah_105_b_a	Sadaltager	الفيل
+surah_105_b_b	Orus	الفيل
+surah_106_a_a	Sadaltager	قريش
+surah_106_a_b	Orus	قريش
+surah_106_b_a	Sadaltager	قريش
+surah_106_b_b	Orus	قريش
+surah_107_a_a	Sadaltager	الماعون
+surah_107_a_b	Orus	الماعون
+surah_107_b_a	Sadaltager	الماعون
+surah_107_b_b	Orus	الماعون
+surah_108_a_a	Sadaltager	الكوثر
+surah_108_a_b	Orus	الكوثر
+surah_108_b_a	Sadaltager	الكوثر
+surah_108_b_b	Orus	الكوثر
+surah_109_a_a	Sadaltager	الكافرون
+surah_109_a_b	Orus	الكافرون
+surah_109_b_a	Sadaltager	الكافرون
+surah_109_b_b	Orus	الكافرون
+surah_110_a_a	Sadaltager	النصر
+surah_110_a_b	Orus	النصر
+surah_110_b_a	Sadaltager	النصر
+surah_110_b_b	Orus	النصر
+surah_111_a_a	Sadaltager	المسد
+surah_111_a_b	Orus	المسد
+surah_111_b_a	Sadaltager	المسد
+surah_111_b_b	Orus	المسد
+surah_112_a_a	Sadaltager	الإِخْلاص
+surah_112_a_b	Orus	الإِخْلاص
+surah_112_b_a	Sadaltager	الإِخْلاص
+surah_112_b_b	Orus	الإِخْلاص
+surah_113_a_a	Sadaltager	الفَلَق
+surah_113_a_b	Orus	الفَلَق
+surah_113_b_a	Sadaltager	الفَلَق
+surah_113_b_b	Orus	الفَلَق
+surah_114_a_a	Sadaltager	النّاس
+surah_114_a_b	Orus	النّاس
+surah_114_b_a	Sadaltager	النّاس
+surah_114_b_b	Orus	النّاس
+tag_mujawwad_a_a	Sadaltager	مُجَوَّدَة
+tag_mujawwad_a_b	Orus	مُجَوَّدَة
+tag_mujawwad_b_a	Sadaltager	مُجَوَّدَة
+tag_mujawwad_b_b	Orus	مُجَوَّدَة
+tag_murattal_a_a	Sadaltager	مُرَتَّلَة
+tag_murattal_a_b	Orus	مُرَتَّلَة
+tag_murattal_b_a	Sadaltager	مُرَتَّلَة
+tag_murattal_b_b	Orus	مُرَتَّلَة
+year_1949_a_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَتِسْعَة وَأَرْبَعين
+year_1949_a_b	Orus	أَلْف وَتِسْعُمِائَة وَتِسْعَة وَأَرْبَعين
+year_1949_b_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَتِسْعَة وَأَرْبَعين
+year_1949_b_b	Orus	أَلْف وَتِسْعُمِائَة وَتِسْعَة وَأَرْبَعين
+year_1958_a_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَثَمانِيَة وَخَمْسين
+year_1958_a_b	Orus	أَلْف وَتِسْعُمِائَة وَثَمانِيَة وَخَمْسين
+year_1958_b_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَثَمانِيَة وَخَمْسين
+year_1958_b_b	Orus	أَلْف وَتِسْعُمِائَة وَثَمانِيَة وَخَمْسين
+year_1962_a_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَاثْنَيْن وَسِتّين
+year_1962_a_b	Orus	أَلْف وَتِسْعُمِائَة وَاثْنَيْن وَسِتّين
+year_1962_b_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَاثْنَيْن وَسِتّين
+year_1962_b_b	Orus	أَلْف وَتِسْعُمِائَة وَاثْنَيْن وَسِتّين
+year_1964_a_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَأَرْبَعَة وَسِتّين
+year_1964_a_b	Orus	أَلْف وَتِسْعُمِائَة وَأَرْبَعَة وَسِتّين
+year_1964_b_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَأَرْبَعَة وَسِتّين
+year_1964_b_b	Orus	أَلْف وَتِسْعُمِائَة وَأَرْبَعَة وَسِتّين
+year_1967_a_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَسَبْعَة وَسِتّين
+year_1967_a_b	Orus	أَلْف وَتِسْعُمِائَة وَسَبْعَة وَسِتّين
+year_1967_b_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَسَبْعَة وَسِتّين
+year_1967_b_b	Orus	أَلْف وَتِسْعُمِائَة وَسَبْعَة وَسِتّين
+year_1969_a_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَتِسْعَة وَسِتّين
+year_1969_a_b	Orus	أَلْف وَتِسْعُمِائَة وَتِسْعَة وَسِتّين
+year_1969_b_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَتِسْعَة وَسِتّين
+year_1969_b_b	Orus	أَلْف وَتِسْعُمِائَة وَتِسْعَة وَسِتّين
+year_1972_a_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَاثْنَيْن وَسَبْعين
+year_1972_a_b	Orus	أَلْف وَتِسْعُمِائَة وَاثْنَيْن وَسَبْعين
+year_1972_b_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَاثْنَيْن وَسَبْعين
+year_1972_b_b	Orus	أَلْف وَتِسْعُمِائَة وَاثْنَيْن وَسَبْعين
+year_1973_a_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَثَلاثَة وَسَبْعين
+year_1973_a_b	Orus	أَلْف وَتِسْعُمِائَة وَثَلاثَة وَسَبْعين
+year_1973_b_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَثَلاثَة وَسَبْعين
+year_1973_b_b	Orus	أَلْف وَتِسْعُمِائَة وَثَلاثَة وَسَبْعين
+year_1974_a_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَأَرْبَعَة وَسَبْعين
+year_1974_a_b	Orus	أَلْف وَتِسْعُمِائَة وَأَرْبَعَة وَسَبْعين
+year_1974_b_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَأَرْبَعَة وَسَبْعين
+year_1974_b_b	Orus	أَلْف وَتِسْعُمِائَة وَأَرْبَعَة وَسَبْعين
+year_1975_a_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَخَمْسَة وَسَبْعين
+year_1975_a_b	Orus	أَلْف وَتِسْعُمِائَة وَخَمْسَة وَسَبْعين
+year_1975_b_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَخَمْسَة وَسَبْعين
+year_1975_b_b	Orus	أَلْف وَتِسْعُمِائَة وَخَمْسَة وَسَبْعين
+year_1976_a_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَسِتَّة وَسَبْعين
+year_1976_a_b	Orus	أَلْف وَتِسْعُمِائَة وَسِتَّة وَسَبْعين
+year_1976_b_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَسِتَّة وَسَبْعين
+year_1976_b_b	Orus	أَلْف وَتِسْعُمِائَة وَسِتَّة وَسَبْعين
+year_1982_a_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَاثْنَيْن وَثَمانين
+year_1982_a_b	Orus	أَلْف وَتِسْعُمِائَة وَاثْنَيْن وَثَمانين
+year_1982_b_a	Sadaltager	أَلْف وَتِسْعُمِائَة وَاثْنَيْن وَثَمانين
+year_1982_b_b	Orus	أَلْف وَتِسْعُمِائَة وَاثْنَيْن وَثَمانين
+year_sixties_a_a	Sadaltager	السِّتّينات
+year_sixties_a_b	Orus	السِّتّينات
+year_sixties_b_a	Sadaltager	السِّتّينات
+year_sixties_b_b	Orus	السِّتّينات
+year_word_a_a	Sadaltager	سَنَة
+year_word_a_b	Orus	سَنَة
+year_word_b_a	Sadaltager	سَنَة
+year_word_b_b	Orus	سَنَة
