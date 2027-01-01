@@ -35,16 +35,6 @@
    "title": "١٠٠٠ نقطة هدية",
    "body": "سجّل في التطبيق، وادخل الكود PUKEGVFB في «إضافة نقاط بالكود» — وهتاخد ١٠٠٠ نقطة. العرض لأول ٢٠ واحد يدخلوا الكود.",
    "minVersion": 8
-  },
-  {
-   "id": "owner-test-banner",
-   "title": "إعلان تجريبي — بنفكّرك بذكر الله في كل وقت",
-   "body": "هيختفي لوحده بعد ساعتين",
-   "kind": "banner",
-   "image": "msgimg/test-banner-plain.jpg",
-   "link": "https://benfakrak.github.io/",
-   "minVersion": 214,
-   "expires": 1798772845
   }
  ]
 }
